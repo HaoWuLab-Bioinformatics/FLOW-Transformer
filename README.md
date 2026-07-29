@@ -15,9 +15,11 @@ FLOW-Transformer/
     └── main new2.py                 # Simplified version for other datasets
 ```
 
+
 ## Framework
 
-!\[FLOW-Transformer Framework](https://github.com/HaoWuLab-Bioinformatics/FLOW-Transformer/blob/master/framework.png)
+![FLOW-Transformer Framework](https://raw.githubusercontent.com/HaoWuLab-Bioinformatics/FLOW-Transformer/master/framework.png)
+
 
 ## Installation
 
