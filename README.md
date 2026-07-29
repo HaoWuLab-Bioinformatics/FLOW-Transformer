@@ -7,11 +7,11 @@ FLOW-Transformer is a hyperbolic Transformer framework for graph node classifica
 ```text
 FLOW-Transformer/
 ├── framework.png                    # Model architecture
-├── yunxing\\\_medium.py                # One-click startup script
+├── yunxing\_medium.py                # One-click startup script
 ├── requirements.txt                 # Python dependencies
 ├── data/                            # Dataset directory
 └── medium/
-    ├── main new4\\\_生物学分析.py       # Cancer dataset analysis
+    ├── main new4\_生物学分析.py       # Cancer dataset analysis
     └── main new2.py                 # Simplified version for other datasets
 ```
 
@@ -47,18 +47,18 @@ On the download page, select **DepMap Public 25Q3**, download the required files
 ### One-Click Startup
 
 ```bash
-python yunxing medium.py
+python yunxing\_medium.py
 ```
 
-The `yunxing medium.py` script automatically starts the cancer dataset experiment and biological analysis.
+The `yunxing\_medium.py` script automatically starts the cancer dataset experiment and biological analysis.
 
 ### Cancer Dataset Analysis
 
-Use `main new4_生物学分析.py` to run experiments and biological analysis on the cancer dataset.
+Use `main\_new4\_生物学分析.py` to run experiments and biological analysis on the cancer dataset.
 
 ```bash
 cd medium
-python main new4 生物学分析.py --dataset cancer --data dir ../data
+python main\_new4\_生物学分析.py --dataset cancer --data dir ../data
 ```
 
 ### Other Dataset Experiments
@@ -67,7 +67,7 @@ Use `main new2.py` as the simplified version for experiments on other datasets.
 
 ```bash
 cd medium
-python main new2.py --dataset cora --data dir ../data
+python main\_new2.py --dataset cora --data dir ../data
 ```
 
 Replace `cora` with the name of the dataset you want to use.
