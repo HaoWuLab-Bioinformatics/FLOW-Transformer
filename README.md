@@ -11,13 +11,13 @@ FLOW-Transformer/
 ├── requirements.txt                 # Python dependencies
 ├── data/                            # Dataset directory
 └── medium/
-    ├── main\\\_new4\\\_生物学分析.py       # Cancer dataset analysis
-    └── main\\\_new2.py                 # Simplified version for other datasets
+    ├── main new4\\\_生物学分析.py       # Cancer dataset analysis
+    └── main new2.py                 # Simplified version for other datasets
 ```
 
 ## Framework
 
-!\[FLOW-Transformer Framework](framework.png)
+!\[FLOW-Transformer Framework](https://github.com/HaoWuLab-Bioinformatics/FLOW-Transformer/blob/master/framework.png)
 
 ## Installation
 
@@ -33,32 +33,39 @@ Place all datasets in the `data/` directory.
 data/
 ```
 
+The cancer dataset is too large to be included in this repository. Please download the **DepMap Public 25Q3** dataset from the official DepMap portal:
+
+https://depmap.org/portal/data_page/?tab=allData
+
+On the download page, select **DepMap Public 25Q3**, download the required files (such as `Model.csv`), and place them in the `data/` directory.
+
+
 ## Usage
 
 ### One-Click Startup
 
 ```bash
-python yunxing\\\_medium.py
+python yunxing medium.py
 ```
 
-The `yunxing\\\_medium.py` script automatically starts the cancer dataset experiment and biological analysis.
+The `yunxing medium.py` script automatically starts the cancer dataset experiment and biological analysis.
 
 ### Cancer Dataset Analysis
 
-Use `main\\\_new4\\\_生物学分析.py` to run experiments and biological analysis on the cancer dataset.
+Use `main new4_生物学分析.py` to run experiments and biological analysis on the cancer dataset.
 
 ```bash
 cd medium
-python main\\\_new4\\\_生物学分析.py --dataset cancer --data\\\_dir ../data
+python main new4 生物学分析.py --dataset cancer --data dir ../data
 ```
 
 ### Other Dataset Experiments
 
-Use `main\\\_new2.py` as the simplified version for experiments on other datasets.
+Use `main new2.py` as the simplified version for experiments on other datasets.
 
 ```bash
 cd medium
-python main\\\_new2.py --dataset cora --data\\\_dir ../data
+python main new2.py --dataset cora --data dir ../data
 ```
 
 Replace `cora` with the name of the dataset you want to use.
